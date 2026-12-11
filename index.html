@@ -1,0 +1,456 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Evelyn B. Soliven — Information Technology student and an aspiring Web Developer."
+    />
+    <meta name="theme-color" content="#fff6ea" />
+    <title>EvelynOS — Evelyn B. Soliven</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <div class="wallpaper"></div>
+    <header class="menubar">
+      <div class="menu-left">
+        <a class="apple-mark" href="#home" aria-label="Home">●</a>
+        <strong class="active-app">EvelynOS</strong>
+        <nav class="desktop-menu" aria-label="Main navigation">
+          <a href="#home">Home</a><a href="#about">About</a
+          ><a href="#skills">Skills</a><a href="#projects">Projects</a
+          ><a href="#contact">Contact</a>
+        </nav>
+      </div>
+      <div class="menu-right">
+        <button
+          id="theme-toggle"
+          type="button"
+          aria-pressed="false"
+          aria-label="Toggle dark mode"
+        >
+          ☾</button
+        ><span id="clock">12:00 PM</span>
+      </div>
+    </header>
+
+    <main class="desktop" id="home">
+      <div class="desktop-label">
+        <span class="desktop-dot"></span> Evelyn's portfolio
+      </div>
+
+      <section class="window hero-window" aria-labelledby="hero-title">
+        <div class="window-titlebar">
+          <div class="traffic-lights">
+            <i class="light red" aria-hidden="true"></i
+            ><i class="light amber" aria-hidden="true"></i
+            ><i class="light green" aria-hidden="true"></i>
+          </div>
+          <span class="window-title">Welcome</span
+          ><span class="window-toolbar">⌕　⋯</span>
+        </div>
+        <div class="hero-content">
+          <div class="hero-text">
+            <div class="finder-path">
+            </div>
+            <p class="overline">WELCOME TO MY PORTFOLIO!</p>
+            <h1 id="hero-title">Evelyn B.<br /><span>Soliven.</span></h1>
+            <p class="hero-lead">
+              An Information Technology student exploring the intersection of
+              technology, creativity, and meaningful digital experiences.
+            </p>
+            <div class="hero-buttons">
+              <a class="mac-button primary" href="#projects"
+                >View my work <span>↗</span></a
+              ><a class="mac-button" href="#about">A little about me</a>
+            </div>
+            <div class="availability">
+              <i></i> Always open to learning, new opportunities and challenges!
+            </div>
+          </div>
+          <div class="hero-profile">
+            <div class="profile-halo"></div>
+            <img
+              src="assets/EVE.png"
+              alt="Illustrated profile placeholder for Evelyn"
+              class="profile-photo"
+            />
+            <div class="profile-caption">
+              <strong>Evelyn B. Soliven</strong
+              ><span>BSIT</span>
+            </div>
+            <div class="profile-file">
+              <span class="file-icon">▧</span
+              ><span
+                >Hi! I'm Eve and here's my portfolio!<small
+                  >Enjoy browsing!</small
+                ></span
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="window info-window" id="about">
+        <div class="window-titlebar">
+          <div class="traffic-lights">
+            <i class="light red"></i><i class="light amber"></i
+            ><i class="light green"></i>
+          </div>
+          <span class="window-title">About Me — Finder</span
+          ><span class="window-toolbar">⌕　⋯</span>
+        </div>
+        <div class="finder-layout">
+          <aside class="finder-sidebar">
+            <p>FAVORITES</p>
+            <a class="selected" href="#about">⌂　 About Me</a
+            ><a href="#skills">▤　 Skills</a><a href="#projects">▧　 Projects</a
+            ><a href="#contact">✉　 Contact</a>
+            <p>LOCATIONS</p>
+            <a href="#home">▣　 Portfolio</a>
+          </aside>
+          <div class="finder-main">
+            <div class="finder-heading">
+              <div>
+                <small>ABOUT / OVERVIEW</small>
+                <h2>A little about me.</h2>
+              </div>
+              <span class="folder-symbol">📁</span>
+            </div>
+            <div class="about-columns">
+              <article class="mini-card">
+                <span class="mini-icon pink">✿</span>
+                <h3>Background</h3>
+                <p>
+                  I'm a third-year Information Technology student at the Polytechnic
+                  University of the Philippines. I am interested on programming, databases, web development, UI/UX, and building
+                  practical digital solutions.
+                </p>
+              </article>
+              <article class="mini-card">
+                <span class="mini-icon blue">⌂</span>
+                <h3>Education</h3>
+                <p>
+                  <strong>Polytechnic University of the Philippines</strong
+                  ><br />Bachelor of Science in Information Technology
+                </p>
+                <p>
+                  <strong>San Lorenzo Ruiz Senior High School</strong>
+                  <strong>(2022-2024)</strong>
+                  <br />STEM Strand | Graduated with High Honors
+                  <br />Vice President of the Ruizian Research Club (2022-2024)
+                  <br />PUBMAT Creative Officer of the RAM (2023-2024)
+                  <br />Public Information Officer of the Ruizian Red Cross Youth (2022-2024)
+                </p>
+                <p>
+                  <strong>Dela Paz High School</strong>
+                  <strong>(2018-2022)</strong>
+                  <br />Graduated as the Valedictorian
+                  <br />Supreme Student Government President (2021-2022)
+                  <br />President of the Mathematics Club (2021-2022)
+                  <br />Poster Making Champion (2018-2022)
+                </p>
+              </article>
+              <article class="mini-card">
+                <span class="mini-icon lemon">☼</span>
+                <h3>Interests</h3>
+                <ul>
+                  <li>Exploring design and digital tools</li>
+                  <li>Creative projects and storytelling</li>
+                  <li>Discovering new skills and ideas</li>
+                  <li>Writing Poems and Stories</li>
+                  <li>Creating Social Media contents</li>
+                  <li>Organizing tasks and creating lists using Notion, Excel and Google Sheets</li>
+                </ul>
+              </article>
+              <article class="mini-card">
+                <span class="mini-icon coral">↗</span>
+                <h3>Goals</h3>
+                <p>
+                  To keep improving and grow into a confident professional and
+                  lifelong learner.
+                </p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="window section-window" id="skills">
+        <div class="window-titlebar">
+          <div class="traffic-lights">
+            <i class="light red"></i><i class="light amber"></i
+            ><i class="light green"></i>
+          </div>
+          <span class="window-title">Skills — System Information</span
+          ><span class="window-toolbar">⌕　⋯</span>
+        </div>
+        <div class="window-content">
+          <div class="section-intro">
+            <small>MY TOOLKIT</small>
+            <h2>Skills & capabilities.</h2>
+            <p>
+              A quick peek of what I've learned and what I'm continuing to
+              practice throughout this year!
+            </p>
+          </div>
+          <div class="skills-grid">
+            <div class="skill-panel">
+              <h3>Technical skills <span class="tag">LEARNING</span></h3>
+              <div class="skill">
+                <div><span>HTML</span><small>90%</small></div>
+                <div class="progress"><i style="width: 90%"></i></div>
+              </div>
+              <div class="skill">
+                <div><span>CSS</span><small>60%</small></div>
+                <div class="progress"><i style="width: 60%"></i></div>
+              </div>
+              <div class="skill">
+                <div><span>JavaScript</span><small>70%</small></div>
+                <div class="progress"><i style="width: 70%"></i></div>
+              </div>
+              <div class="skill">
+                <div><span>SQL & Databases</span><small>60%</small></div>
+                <div class="progress"><i style="width: 60%"></i></div>
+              </div>
+              <div class="skill">
+                <div><span>Java</span><small>85%</small></div>
+                <div class="progress"><i style="width: 85%"></i></div>
+              </div>
+              <div class="skill">
+                <div><span>Figma</span><small>80%</small></div>
+                <div class="progress"><i style="width: 80%"></i></div>
+              </div>
+            </div>
+            <div class="skill-panel strengths">
+              <h3>Other strengths</h3>
+              <ul class="chips">
+                <li>Communication</li>
+                <li>Problem solving</li>
+                <li>Adaptability</li>
+                <li>Teamwork</li>
+                <li>Time management</li>
+                <li>Creativity</li>
+                <li>Willingness to learn</li>
+              </ul>
+              <h3 class="tools-title">Tools I've explored</h3>
+              <p>Visual Studio Code · GitHub · Figma · XAMPP · MySQL</p>
+            </div>
+          </div>
+          <div class="table-scroll">
+            <table>
+              <caption>
+                Learning toolkit
+              </caption>
+              <thead>
+                <tr>
+                  <th>Category</th>
+                  <th>Tools / Skills</th>
+                  <th>Focus</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Web development</td>
+                  <td>HTML, CSS, JavaScript</td>
+                  <td>Building web pages</td>
+                </tr>
+                <tr>
+                  <td>Programming</td>
+                  <td>Java</td>
+                  <td>Programming fundamentals</td>
+                </tr>
+                <tr>
+                  <td>Database</td>
+                  <td>SQL, MySQL</td>
+                  <td>Data management</td>
+                </tr>
+                <tr>
+                  <td>Development tools</td>
+                  <td>VS Code, GitHub, XAMPP</td>
+                  <td>Building projects</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="window section-window" id="projects">
+        <div class="window-titlebar">
+          <div class="traffic-lights">
+            <i class="light red"></i><i class="light amber"></i
+            ><i class="light green"></i>
+          </div>
+          <span class="window-title">Projects — Gallery</span
+          ><span class="window-toolbar">▦　⋯</span>
+        </div>
+        <div class="window-content">
+          <div class="section-intro">
+            <small>RECENT FILES</small>
+            <h2>My projects.</h2>
+            <p>
+              Here's a glimpse of some of the PUBMATS I created this year.
+            </p>
+          </div>
+          <div class="project-grid">
+            <article class="project">
+              <figure>
+                <img
+                  src="assets/tarp.png"
+                  alt="Tarpaulin for CFC"
+                />
+                <figcaption>
+                  Tarpaulin PUBMAT for Couples for Christ (CFC)
+                </figcaption>
+              </figure>
+              <div class="project-info">
+                <small>Tarpaulin PUBMAT | Made using Canva</small>
+                <h3>Fellowship Night Tarpaulin</h3>
+                <p>
+                  A Fellowship Night organized by Couples for Christ (CFC)!
+                </p>
+                <div class="chips">
+                  <span>PUBMAT</span><span>Made using Canva</span>
+                </div>
+              </div>
+            </article>
+            <article class="project">
+              <figure>
+                <img
+                  src="assets/PUBMAT EXERCISE 2.png"
+                  alt="PUBMAT Creation using Canva"
+                />
+                <figcaption>Sample PUBMAT for Lays Chips</figcaption>
+              </figure>
+              <div class="project-info">
+                <small>Sample PUBMAT | Made using Canva</small>
+                <h3>Pubmat for Lays Chips</h3>
+                <p>
+                  My sample entry for Lays Chips!
+                </p>
+                <div class="chips">
+                  <span>PUBMAT</span><span>Made using Canva</span>
+                </div>
+              </div>
+            </article>
+            <article class="project">
+              <figure>
+                <img
+                  src="assets/PUBMAT EXERCISE 3.png"
+                  alt="PUBMAT Creation using Canva"
+                />
+                <figcaption>Sample PUBMAT for Pringles</figcaption>
+              </figure>
+              <div class="project-info">
+                <small>Sample PUBMAT | Made using Canva</small>
+                <h3>Pubmat for Pringles</h3>
+                <p>
+                   My sample entry for Pringles!
+                </p>
+                <div class="chips">
+                  <span>PUBMAT</span><span>Made using Canva</span>
+                </div>
+              </div>
+            </article>
+      </section>
+
+      <section class="window contact-window" id="contact">
+        <div class="window-titlebar">
+          <div class="traffic-lights">
+            <i class="light red"></i><i class="light amber"></i
+            ><i class="light green"></i>
+          </div>
+          <span class="window-title">Mail — New Message</span
+          ><span class="window-toolbar">✉　⋯</span>
+        </div>
+        <div class="contact-content">
+          <div class="contact-intro">
+            <small>LET'S CONNECT</small>
+            <h2>Send me a message.</h2>
+            <p>
+              I'm open to learning opportunities, collaborations, and
+              conversations about technology and creative work.
+            </p>
+            <span class="disclaimer">Let's chat and connect!</span>
+          </div>
+
+          <form
+            id="contact-form"
+            action="https://formspree.io/f/mljnjnpe"
+            method="POST"
+          >
+            <label for="name">Name</label>
+            <input
+              id="name"
+              name="name"
+              type="text"
+              placeholder="Your name"
+              required
+            />
+
+            <label for="email">Email address</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              placeholder="you@example.com"
+              required
+            />
+
+            <label for="message">Message</label>
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Type your message..."
+              required
+            ></textarea>
+
+            <input
+              type="hidden"
+              name="_subject"
+              value="New message from EvelynOS Portfolio"
+            />
+
+            <button type="submit" class="send-button">
+              Send <span>↑</span>
+            </button>
+
+            <p
+              id="form-status"
+              class="form-status"
+              role="status"
+              aria-live="polite"
+            ></p>
+          </form>
+        </div>
+      </section>
+      <footer class="desktop-footer">
+        Made with curiosity by Evelyn B. Soliven · © <span id="year"></span>
+      </footer>
+    </main>
+
+    <nav class="dock-wrap" aria-label="Portfolio shortcuts">
+      <div class="dock">
+        <a href="#home" class="dock-item" aria-label="Home"
+          ><span class="dock-icon finder">⌂</span><small>Home</small></a
+        >
+        <a href="#about" class="dock-item" aria-label="About"
+          ><span class="dock-icon about">●</span><small>About</small></a
+        >
+        <a href="#skills" class="dock-item" aria-label="Skills"
+          ><span class="dock-icon skills">▤</span><small>Skills</small></a
+        >
+        <a href="#projects" class="dock-item" aria-label="Projects"
+          ><span class="dock-icon projects">▧</span><small>Projects</small></a
+        >
+        <a href="#contact" class="dock-item" aria-label="Contact"
+          ><span class="dock-icon mail">✉</span><small>Mail</small></a
+        >
+      </div>
+    </nav>
+  </body>
+</html>
